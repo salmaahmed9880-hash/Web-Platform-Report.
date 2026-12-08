@@ -1,0 +1,45 @@
+body{
+    background-color :#8098ff;
+    font-family:Arial;
+    text-align: center;
+}
+h1{
+    color: red;
+    font-size:30px;
+}
+h2{
+    color: darkblue;
+}
+   .first{
+     color: green; 
+    }
+  p{
+      font-size:18px; 
+  }  
+ul,ol{
+    text-align: right;
+ width:70%;
+ margin: auto ;   
+}
+table {
+    margin: auto;
+    background-color:red;
+} 
+th{
+  background-color:Brown; 
+  font-size: 28px;
+}
+td,th{
+    padding:8px;
+}
+img{
+    width:400px;
+    border-radius:15px;
+    margin: 15px;
+}
+button {
+    background-color: yellow;
+    padding:10px;
+    font-size: 16px;
+    cursor: pointer;
+}
